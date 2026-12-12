@@ -27,7 +27,7 @@ from pathlib import Path
 
 SITE = "https://mrjohnson.app"
 APP_URL = "https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976"
-GOATCOUNTER = "https://mrjohnson.goatcounter.com/count"
+GOATCOUNTER = "https://axb2.goatcounter.com/count"
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "_blog"
 OUT = ROOT / "blog"
