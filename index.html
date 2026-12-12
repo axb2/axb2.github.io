@@ -3,19 +3,84 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Mr. Johnson: Quit Porn – Keep him alive. Stay clean.</title>
-  <meta name="description" content="Mr. Johnson turns quitting porn into a game. Every day an anvil drops on him. Stay clean, heal him, and watch him come back to life. Free on iPhone." />
+  <title>Mr. Johnson: Quit Porn App for iPhone – Gamified NoFap Streak Tracker</title>
+  <meta name="description" content="Mr. Johnson is the quit porn app that turns your streak into a game. Stay clean, heal your character, beat urges with a panic button and climb the leaderboard. Free on iPhone." />
+  <link rel="canonical" href="https://mrjohnson.app/" />
   <meta name="theme-color" content="#15124f" />
   <meta name="apple-itunes-app" content="app-id=6753561976" />
 
-  <meta property="og:title" content="Mr. Johnson: Quit Porn" />
-  <meta property="og:description" content="Your streak is a character that needs your help to survive. Stay clean and keep Mr. Johnson alive." />
-  <meta property="og:image" content="https://mrjohnson.app/assets/screens/home.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mr. Johnson" />
+  <meta property="og:title" content="Mr. Johnson: Quit Porn App" />
+  <meta property="og:description" content="Your streak is a character who needs your help to survive. Stay clean and keep Mr. Johnson alive. Free on iPhone." />
+  <meta property="og:image" content="https://mrjohnson.app/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://mrjohnson.app/" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mr. Johnson: Quit Porn App" />
+  <meta name="twitter:description" content="Your streak is a character who needs your help to survive. Stay clean and keep Mr. Johnson alive." />
+  <meta name="twitter:image" content="https://mrjohnson.app/assets/og.jpg" />
 
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Mr. Johnson: Quit Porn",
+    "alternateName": "Mr. Johnson",
+    "description": "A quit porn app that gamifies your streak. Every day an anvil drops on Mr. Johnson. Stay clean, heal him with a potion, earn XP and coins, unlock skins and badges, and compete on the leaderboard.",
+    "url": "https://mrjohnson.app/",
+    "image": "https://mrjohnson.app/assets/og.jpg",
+    "screenshot": [
+      "https://mrjohnson.app/assets/screens/home.jpg",
+      "https://mrjohnson.app/assets/screens/leaderboards.jpg",
+      "https://mrjohnson.app/assets/screens/badges.jpg",
+      "https://mrjohnson.app/assets/screens/skins.jpg"
+    ],
+    "operatingSystem": "iOS 17.6 or later",
+    "applicationCategory": "HealthApplication",
+    "installUrl": "https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976",
+    "downloadUrl": "https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Organization", "name": "Mr. Johnson", "url": "https://mrjohnson.app/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Mr. Johnson?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is a quit porn app for iPhone that turns your streak into a game. Your streak is a character who takes daily damage from an anvil. Stay clean and heal him to watch him go from beaten-up to healthy and thriving." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Mr. Johnson free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is free to download on the App Store. A subscription unlocks the full experience." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Mr. Johnson help me quit porn?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It keeps you motivated with a character you care about, gives you a panic button for urges, daily affirmations, a Home Screen widget, badges, skins, teams and a global leaderboard for accountability." }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if I relapse?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson takes damage and enters a fragile window where healing is harder for a while, mirroring how recovery really feels. Your character, badges and skins stay, so you can pick him up and keep going." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Mr. Johnson available on Android?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is currently available on iPhone only, running iOS 17.6 or later." }
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -64,25 +129,30 @@
 
     .nav {
       position: fixed;
-      inset: 0 0 auto 0;
+      top: 14px;
+      left: 0;
+      right: 0;
       z-index: 50;
-      transition: background 0.3s ease, border-color 0.3s ease;
-      border-bottom: 1px solid transparent;
-    }
-
-    .nav.scrolled {
-      background: rgba(21, 18, 79, 0.75);
-      backdrop-filter: saturate(160%) blur(18px);
-      -webkit-backdrop-filter: saturate(160%) blur(18px);
-      border-color: var(--line);
+      padding: 0 16px;
     }
 
     .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      max-width: 1080px;
+      height: 60px;
+      padding: 0 8px 0 12px;
+      border-radius: 999px;
+      background: rgba(40, 36, 130, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: saturate(160%) blur(18px);
+      -webkit-backdrop-filter: saturate(160%) blur(18px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+      transition: background 0.3s ease;
     }
+
+    .nav.scrolled .nav-inner { background: rgba(26, 22, 98, 0.82); }
 
     .brand {
       display: flex;
@@ -102,13 +172,24 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 4px;
       font-size: 14px;
-      color: var(--muted);
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
     }
 
-    .nav-links a:not(.btn) { transition: color 0.2s ease; }
-    .nav-links a:not(.btn):hover { color: var(--text); }
+    .nav-links a:not(.btn) {
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-links .btn { margin-left: 8px; }
 
     /* ---------- Buttons ---------- */
 
@@ -125,10 +206,20 @@
     .btn:hover { transform: translateY(-1px); }
 
     .btn-small {
-      padding: 9px 18px;
+      padding: 11px 20px;
       font-size: 14px;
-      color: #1a0d00;
-      background: linear-gradient(180deg, var(--orange-2), var(--orange));
+      color: #fff;
+      background: linear-gradient(180deg, #ffa53a, var(--orange));
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 6px 20px rgba(255, 122, 7, 0.35);
+      text-shadow: 0 1px 1px rgba(120, 50, 0, 0.25);
+    }
+
+    .btn-small:hover {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 8px 26px rgba(255, 122, 7, 0.5);
     }
 
     .appstore {
@@ -164,9 +255,16 @@
 
     .hero {
       position: relative;
-      padding: 116px 0 0;
-      text-align: center;
+      padding: 120px 0 40px;
       isolation: isolate;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 40px;
+      min-height: min(760px, calc(100vh - 120px));
     }
 
     .hero::before {
@@ -175,8 +273,8 @@
       inset: 0;
       z-index: -2;
       background:
-        radial-gradient(70% 55% at 50% 25%, rgba(88, 120, 255, 0.6), transparent 72%),
-        radial-gradient(40% 30% at 50% 75%, rgba(255, 122, 7, 0.14), transparent 70%);
+        radial-gradient(55% 60% at 30% 40%, rgba(88, 120, 255, 0.55), transparent 72%),
+        radial-gradient(35% 50% at 75% 50%, rgba(255, 122, 7, 0.14), transparent 70%);
     }
 
     .quilt {
@@ -190,13 +288,14 @@
     }
 
     .hero h1 {
-      margin: 0 auto;
-      max-width: 900px;
-      font-size: clamp(48px, 9vw, 104px);
+      margin: 0;
+      font-size: clamp(44px, 5.2vw, 80px);
       line-height: 0.98;
       letter-spacing: -0.045em;
       font-weight: 800;
     }
+
+    .nowrap { white-space: nowrap; }
 
     .hero h1 em {
       font-style: normal;
@@ -207,36 +306,22 @@
     }
 
     .hero .lede {
-      max-width: 560px;
-      margin: 26px auto 36px;
+      max-width: 520px;
+      margin: 26px 0 36px;
       font-size: clamp(17px, 2vw, 20px);
       color: var(--muted);
     }
 
     .hero-meta {
-      margin-top: 18px;
+      margin-top: 16px;
       font-size: 13px;
       color: var(--dim);
     }
 
     .hero-stage {
       position: relative;
-      margin: 52px auto 0;
-      height: 640px;
-      max-width: 900px;
+      height: 680px;
       perspective: 1800px;
-    }
-
-    .hero-stage::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 220px;
-      background: linear-gradient(180deg, transparent, var(--bg));
-      pointer-events: none;
-      z-index: 3;
     }
 
     /* ---------- Phone ---------- */
@@ -273,12 +358,12 @@
     .hero-phone {
       position: absolute;
       left: 50%;
-      top: 0;
-      width: 320px;
-      margin-left: -160px;
+      top: 50%;
+      width: 300px;
+      margin: -325px 0 0 -150px;
       z-index: 2;
       transform-style: preserve-3d;
-      transform: rotateX(var(--rx, 14deg)) rotateY(var(--ry, -18deg)) rotateZ(var(--rz, 6deg));
+      transform: rotateX(var(--rx, 8deg)) rotateY(var(--ry, -16deg)) rotateZ(var(--rz, 4deg));
       transition: transform 0.1s linear;
       will-change: transform;
     }
@@ -323,9 +408,9 @@
       max-height: 28px;
     }
 
-    .chip-streak { left: 4%; top: 120px; }
+    .chip-streak { left: -12%; top: 150px; }
 
-    .chip-hp { right: 3%; top: 300px; animation-delay: -3s; }
+    .chip-hp { right: -10%; top: 430px; animation-delay: -3s; }
 
     .hp-bar {
       margin-top: 6px;
@@ -652,6 +737,103 @@
       color: var(--muted);
     }
 
+    /* Blog cards */
+
+    .blog-cards {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .blog-card {
+      display: block;
+      padding: 28px;
+      border-radius: 24px;
+      background: var(--glass);
+      border: 1px solid var(--line);
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+    }
+
+    .blog-card:hover {
+      border-color: rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-2px);
+    }
+
+    .blog-card span {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--orange-2);
+    }
+
+    .blog-card h3 {
+      margin: 10px 0 8px;
+      font-size: 20px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .blog-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .more-link {
+      font-weight: 600;
+      color: var(--orange-2);
+    }
+
+    /* FAQ */
+
+    .faq {
+      max-width: 760px;
+      margin: 56px auto 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq details {
+      border-radius: 20px;
+      background: var(--glass);
+      border: 1px solid var(--line);
+      padding: 0 24px;
+    }
+
+    .faq summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 22px 32px 22px 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      position: relative;
+    }
+
+    .faq summary::-webkit-details-marker { display: none; }
+
+    .faq summary::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--orange-2);
+      transition: transform 0.2s ease;
+    }
+
+    .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+
+    .faq details p {
+      margin: -6px 0 22px;
+      color: var(--muted);
+    }
+
     /* CTA */
 
     .cta {
@@ -834,6 +1016,24 @@
     /* ---------- Responsive ---------- */
 
     @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        min-height: 0;
+        text-align: center;
+        gap: 48px;
+      }
+
+      .hero .lede { margin-left: auto; margin-right: auto; }
+
+      .hero-stage {
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .chip-streak { left: 0; }
+      .chip-hp { right: 0; }
+
       .feature,
       .feature.flip {
         grid-template-columns: 1fr;
@@ -855,7 +1055,8 @@
       .evolution { grid-template-columns: repeat(2, 1fr); }
 
       .steps,
-      .extras { grid-template-columns: 1fr; }
+      .extras,
+      .blog-cards { grid-template-columns: 1fr; }
 
       .skins {
         flex-wrap: wrap;
@@ -868,19 +1069,23 @@
     @media (max-width: 640px) {
       .nav-links a:not(.btn) { display: none; }
 
+      .nav { top: 10px; padding: 0 10px; }
+
+      .nav-inner { height: 56px; }
+
       .hero { padding-top: 100px; }
 
-      .hero-stage { height: 520px; margin-top: 40px; }
+      .hero-stage { height: 580px; }
 
       .hero-phone {
         width: 260px;
-        margin-left: -130px;
+        margin: -282px 0 0 -130px;
       }
 
       .hero-phone .phone { width: 260px; }
 
-      .chip-streak { left: 0; top: 60px; }
-      .chip-hp { right: 0; top: 260px; }
+      .chip-streak { left: 0; top: 70px; }
+      .chip-hp { right: 0; top: 360px; }
 
       .float-chip { padding: 10px 12px; }
 
@@ -909,8 +1114,9 @@
       <nav class="nav-links">
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
+        <a href="/blog/">Blog</a>
         <a href="#privacy">Privacy</a>
-        <a class="btn btn-small" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976">Download</a>
+        <a class="btn btn-small" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" data-goatcounter-click="download-header" data-goatcounter-title="App Store click: header">Download</a>
       </nav>
     </div>
   </header>
@@ -920,18 +1126,20 @@
     <!-- HERO -->
     <section class="hero">
       <div class="quilt"></div>
-      <div class="wrap">
-        <h1 class="reveal"><em>Quit porn.</em><br />Save Mr. Johnson.</h1>
-        <p class="lede reveal">
-          Your streak is a living character who needs your help to survive.
-          Stay clean, heal him every day, and watch him come back to life.
-        </p>
-        <div class="reveal">
-          <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store">
-            <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            <span><small>Download on the</small><strong>App Store</strong></span>
-          </a>
-          <div class="hero-meta">Free to download · iPhone · iOS 17.6+</div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="reveal"><em>Quit porn.</em><br />Save <span class="nowrap">Mr. Johnson.</span></h1>
+          <p class="lede reveal">
+            Your streak is a living character who needs your help to survive.
+            Stay clean, heal him every day, and watch him come back to life.
+          </p>
+          <div class="reveal">
+            <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store" data-goatcounter-click="download-hero" data-goatcounter-title="App Store click: hero">
+              <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+              <span><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+            <div class="hero-meta">Free to download · iPhone · iOS 17.6+</div>
+          </div>
         </div>
 
         <div class="hero-stage">
@@ -1104,7 +1312,7 @@
     <section class="section" style="padding-top: 40px;">
       <div class="wrap center">
         <div class="kicker reveal">Built for the hard moments</div>
-        <h2 class="h2 reveal">Everything you need to stay clean.</h2>
+        <h2 class="h2 reveal">Here for you on the tough days.</h2>
 
         <div class="extras" style="text-align:left;">
           <div class="extra reveal">
@@ -1141,6 +1349,68 @@
       </div>
     </section>
 
+    <!-- BLOG -->
+    <section class="section" style="padding-top: 40px;">
+      <div class="wrap">
+        <div class="center">
+          <div class="kicker reveal">From the blog</div>
+          <h2 class="h2 reveal">Learn how to quit for good.</h2>
+        </div>
+        <div class="blog-cards">
+          <a class="blog-card reveal" href="/blog/how-to-quit-porn/">
+            <span>Guide</span>
+            <h3>How to Quit Porn: A Practical, Step-by-Step Guide</h3>
+            <p>Why it's hard, how to set yourself up to win, and what to do when urges hit.</p>
+          </a>
+          <a class="blog-card reveal" href="/blog/best-apps-to-quit-porn/">
+            <span>Apps</span>
+            <h3>The Best Apps to Quit Porn in 2026</h3>
+            <p>Streak trackers, blockers and accountability tools compared.</p>
+          </a>
+          <a class="blog-card reveal" href="/blog/how-to-stop-porn-urges/">
+            <span>Urges</span>
+            <h3>How to Stop Porn Urges in the Moment</h3>
+            <p>12 practical techniques to get through a craving right now.</p>
+          </a>
+        </div>
+        <div class="center" style="margin-top: 28px;">
+          <a class="more-link" href="/blog/">All articles &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="padding-top: 40px;">
+      <div class="wrap">
+        <div class="center">
+          <div class="kicker reveal">FAQ</div>
+          <h2 class="h2 reveal">Questions, answered.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>What is Mr. Johnson?</summary>
+            <p>Mr. Johnson is a quit porn app for iPhone that turns your streak into a game. Your streak is a character who takes daily damage from an anvil. Stay clean and heal him to watch him go from beaten-up to healthy and thriving.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is Mr. Johnson free?</summary>
+            <p>Mr. Johnson is free to download on the App Store. A subscription unlocks the full experience.</p>
+          </details>
+          <details class="reveal">
+            <summary>How does Mr. Johnson help me quit porn?</summary>
+            <p>It keeps you motivated with a character you care about, gives you a panic button for urges, daily affirmations, a Home Screen widget, badges, skins, teams and a global leaderboard for accountability.</p>
+          </details>
+          <details class="reveal">
+            <summary>What happens if I relapse?</summary>
+            <p>Mr. Johnson takes damage and enters a fragile window where healing is harder for a while, mirroring how recovery really feels. Your character, badges and skins stay, so you can pick him up and keep going.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is Mr. Johnson available on Android?</summary>
+            <p>Mr. Johnson is currently available on iPhone only, running iOS 17.6 or later.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- CTA -->
     <section style="padding: 0 0 40px;">
       <div class="wrap">
@@ -1148,7 +1418,7 @@
           <div class="quilt"></div>
           <h2 class="h2">Stop counting days.<br />Start playing the game.</h2>
           <p class="sub">Mr. Johnson is waiting. Download free on the App Store.</p>
-          <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store">
+          <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store" data-goatcounter-click="download-cta" data-goatcounter-title="App Store click: bottom CTA">
             <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
             <span><small>Download on the</small><strong>App Store</strong></span>
           </a>
@@ -1307,7 +1577,8 @@
         Mr. Johnson
       </a>
       <nav>
-        <a href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976">App Store</a>
+        <a href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" data-goatcounter-click="download-footer" data-goatcounter-title="App Store click: footer">App Store</a>
+        <a href="/blog/">Blog</a>
         <a href="#privacy">Privacy</a>
         <a href="#terms">Terms</a>
         <a href="mailto:teamrainydays@gmail.com">Contact</a>
@@ -1327,9 +1598,9 @@
 
       if (!reduced && phone) {
         const t = Math.min(y / 520, 1);
-        phone.style.setProperty("--rx", (14 * (1 - t)).toFixed(2) + "deg");
-        phone.style.setProperty("--ry", (-18 * (1 - t)).toFixed(2) + "deg");
-        phone.style.setProperty("--rz", (6 * (1 - t)).toFixed(2) + "deg");
+        phone.style.setProperty("--rx", (8 * (1 - t)).toFixed(2) + "deg");
+        phone.style.setProperty("--ry", (-16 * (1 - t)).toFixed(2) + "deg");
+        phone.style.setProperty("--rz", (4 * (1 - t)).toFixed(2) + "deg");
       }
     }
 
@@ -1349,5 +1620,6 @@
 
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+  <script data-goatcounter="https://mrjohnson.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
