@@ -129,30 +129,25 @@
 
     .nav {
       position: fixed;
-      top: 14px;
-      left: 0;
-      right: 0;
+      inset: 0 0 auto 0;
       z-index: 50;
-      padding: 0 16px;
+      border-bottom: 1px solid transparent;
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .nav.scrolled {
+      background: rgba(21, 18, 79, 0.78);
+      backdrop-filter: saturate(160%) blur(18px);
+      -webkit-backdrop-filter: saturate(160%) blur(18px);
+      border-color: var(--line);
     }
 
     .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      max-width: 1080px;
-      height: 60px;
-      padding: 0 8px 0 12px;
-      border-radius: 999px;
-      background: rgba(40, 36, 130, 0.45);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: saturate(160%) blur(18px);
-      -webkit-backdrop-filter: saturate(160%) blur(18px);
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
-      transition: background 0.3s ease;
+      height: 72px;
     }
-
-    .nav.scrolled .nav-inner { background: rgba(26, 22, 98, 0.82); }
 
     .brand {
       display: flex;
@@ -1069,9 +1064,7 @@
     @media (max-width: 640px) {
       .nav-links a:not(.btn) { display: none; }
 
-      .nav { top: 10px; padding: 0 10px; }
-
-      .nav-inner { height: 56px; }
+      .nav-inner { height: 64px; }
 
       .hero { padding-top: 100px; }
 
