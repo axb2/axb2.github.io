@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Mr. Johnson: Quit Porn App for iPhone – Gamified NoFap Streak Tracker</title>
-  <meta name="description" content="Mr. Johnson is the quit porn app that turns your streak into a game. Stay clean, heal your character, beat urges with a panic button and climb the leaderboard. Free on iPhone." />
+  <meta name="description" content="Mr. Johnson is the quit porn app that turns your streak into a game. Stay clean, heal your character, beat urges with a panic button and climb the leaderboard. Subscription required." />
   <link rel="canonical" href="https://mrjohnson.app/" />
   <meta name="theme-color" content="#15124f" />
   <meta name="apple-itunes-app" content="app-id=6753561976" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Mr. Johnson" />
   <meta property="og:title" content="Mr. Johnson: Quit Porn App" />
-  <meta property="og:description" content="Your streak is a character who needs your help to survive. Stay clean and keep Mr. Johnson alive. Free on iPhone." />
+  <meta property="og:description" content="Your streak is a character who needs your help to survive. Stay clean and keep Mr. Johnson alive. Subscription required." />
   <meta property="og:image" content="https://mrjohnson.app/assets/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -31,7 +31,7 @@
     "@type": "MobileApplication",
     "name": "Mr. Johnson: Quit Porn",
     "alternateName": "Mr. Johnson",
-    "description": "A quit porn app that gamifies your streak. Every day an anvil drops on Mr. Johnson. Stay clean, heal him with a potion, earn XP and coins, unlock skins and badges, and compete on the leaderboard.",
+    "description": "Mr. Johnson is a gamified quit porn app for iPhone. Each day you stay porn-free, you can heal a character with a potion. Longer streaks make each heal stronger.",
     "url": "https://mrjohnson.app/",
     "image": "https://mrjohnson.app/assets/og.jpg",
     "screenshot": [
@@ -44,7 +44,9 @@
     "applicationCategory": "HealthApplication",
     "installUrl": "https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976",
     "downloadUrl": "https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "sameAs": "https://apps.apple.com/us/app/mr-johnson-quit-porn/id6753561976",
+    "isAccessibleForFree": false,
+    "featureList": ["Daily character healing", "Streak badges", "Urge breaks", "Teams", "Global leaderboard"],
     "author": { "@type": "Organization", "name": "Mr. Johnson", "url": "https://mrjohnson.app/" }
   }
   </script>
@@ -56,27 +58,58 @@
       {
         "@type": "Question",
         "name": "What is Mr. Johnson?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is a quit porn app for iPhone that turns your streak into a game. Your streak is a character who takes daily damage from an anvil. Stay clean and heal him to watch him go from beaten-up to healthy and thriving." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mr. Johnson is a gamified quit porn app for iPhone. Each day you stay porn-free, you can heal a character with a potion. Longer streaks make each heal stronger."
+        }
       },
       {
         "@type": "Question",
         "name": "Is Mr. Johnson free?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is free to download on the App Store. A subscription unlocks the full experience." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mr. Johnson is free to download on the App Store. A subscription is required to use the app. Check the purchase screen for current prices and trial terms."
+        }
       },
       {
         "@type": "Question",
         "name": "How does Mr. Johnson help me quit porn?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It keeps you motivated with a character you care about, gives you a panic button for urges, daily affirmations, a Home Screen widget, badges, skins, teams and a global leaderboard for accountability." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It keeps you motivated with a character you care about, gives you a panic button for urges, daily affirmations, a Home Screen widget, badges, skins, teams and a global leaderboard for accountability."
+        }
       },
       {
         "@type": "Question",
         "name": "What happens if I relapse?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson takes damage and enters a fragile window where healing is harder for a while, mirroring how recovery really feels. Your character, badges and skins stay, so you can pick him up and keep going." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recording a relapse resets your streak. If you already healed today, that heal is reversed. You keep your character, unlocked skins and earned badges."
+        }
       },
       {
         "@type": "Question",
         "name": "Is Mr. Johnson available on Android?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mr. Johnson is currently available on iPhone only, running iOS 17.6 or later." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mr. Johnson is currently available on iPhone only, running iOS 17.6 or later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Mr. Johnson block adult websites?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mr. Johnson tracks your check-ins and gives you an urge break tool. To restrict adult websites on iPhone, use Screen Time alongside the app."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the healing streak work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After daily damage, a completed check-in adds 1 HP on days 1–3, 2 HP on days 4–7, 3 HP on days 8–14 and 4 HP from day 15 onward. HP measures your character’s health in the game."
+        }
       }
     ]
   }
@@ -1123,15 +1156,15 @@
         <div class="hero-copy">
           <h1 class="reveal"><em>Quit porn.</em><br />Save <span class="nowrap">Mr. Johnson.</span></h1>
           <p class="lede reveal">
-            Your streak is a living character who needs your help to survive.
-            Stay clean, heal him every day, and watch him come back to life.
+            A quit porn app for iPhone that turns your streak into a game.
+            Stay porn-free, heal Mr. Johnson, and watch him come back to life.
           </p>
           <div class="reveal">
             <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store" data-goatcounter-click="download-hero" data-goatcounter-title="App Store click: hero">
               <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
               <span><small>Download on the</small><strong>App Store</strong></span>
             </a>
-            <div class="hero-meta">Free to download · iPhone · iOS 17.6+</div>
+            <div class="hero-meta">iPhone · iOS 17.6+ · Subscription required</div>
           </div>
         </div>
 
@@ -1219,7 +1252,7 @@
           <div class="step reveal">
             <div class="num"><img src="assets/icons/potion.svg" alt="" /></div>
             <h3>Stay clean, heal him</h3>
-            <p>Check in clean and feed him a healing potion. It repairs the damage, boosts his XP and earns you discipline coins.</p>
+            <p>Check in clean and feed him a healing potion. Longer streaks make each potion stronger.</p>
           </div>
           <div class="step reveal">
             <div class="num"><img src="assets/icons/star.png" alt="" /></div>
@@ -1325,8 +1358,8 @@
           </div>
           <div class="extra reveal">
             <div class="emoji">🩹</div>
-            <h3>Fragile window</h3>
-            <p>Realistic difficulty after a relapse, when healing is harder and you're most vulnerable.</p>
+            <h3>Starting again</h3>
+            <p>A relapse resets your streak. Keep your badges and start building your streak again.</p>
           </div>
           <div class="extra reveal">
             <div class="emoji">🗓️</div>
@@ -1358,7 +1391,7 @@
           <a class="blog-card reveal" href="/blog/best-apps-to-quit-porn/">
             <span>Apps</span>
             <h3>The Best Apps to Quit Porn in 2026</h3>
-            <p>Streak trackers, blockers and accountability tools compared.</p>
+            <p>Compare Mr. Johnson, QUITTR, Brainbuddy and iPhone Screen Time.</p>
           </a>
           <a class="blog-card reveal" href="/blog/how-to-stop-porn-urges/">
             <span>Urges</span>
@@ -1381,12 +1414,20 @@
         </div>
         <div class="faq">
           <details class="reveal">
+            <summary>How does the healing streak work?</summary>
+            <p>After daily damage, a completed check-in adds 1 HP on days 1–3, 2 HP on days 4–7, 3 HP on days 8–14 and 4 HP from day 15 onward. HP measures your character’s health in the game.</p>
+          </details>
+          <details class="reveal">
+            <summary>Does Mr. Johnson block adult websites?</summary>
+            <p>Mr. Johnson tracks your check-ins and gives you an urge break tool. To restrict adult websites on iPhone, use Screen Time alongside the app.</p>
+          </details>
+          <details class="reveal">
             <summary>What is Mr. Johnson?</summary>
-            <p>Mr. Johnson is a quit porn app for iPhone that turns your streak into a game. Your streak is a character who takes daily damage from an anvil. Stay clean and heal him to watch him go from beaten-up to healthy and thriving.</p>
+            <p>Mr. Johnson is a gamified quit porn app for iPhone. Each day you stay porn-free, you can heal a character with a potion. Longer streaks make each heal stronger.</p>
           </details>
           <details class="reveal">
             <summary>Is Mr. Johnson free?</summary>
-            <p>Mr. Johnson is free to download on the App Store. A subscription unlocks the full experience.</p>
+            <p>Mr. Johnson is free to download on the App Store. A subscription is required to use the app. Check the purchase screen for current prices and trial terms.</p>
           </details>
           <details class="reveal">
             <summary>How does Mr. Johnson help me quit porn?</summary>
@@ -1394,7 +1435,7 @@
           </details>
           <details class="reveal">
             <summary>What happens if I relapse?</summary>
-            <p>Mr. Johnson takes damage and enters a fragile window where healing is harder for a while, mirroring how recovery really feels. Your character, badges and skins stay, so you can pick him up and keep going.</p>
+            <p>Recording a relapse resets your streak. If you already healed today, that heal is reversed. You keep your character, unlocked skins and earned badges.</p>
           </details>
           <details class="reveal">
             <summary>Is Mr. Johnson available on Android?</summary>
@@ -1410,7 +1451,7 @@
         <div class="cta reveal">
           <div class="quilt"></div>
           <h2 class="h2">Stop counting days.<br />Start playing the game.</h2>
-          <p class="sub">Mr. Johnson is waiting. Download free on the App Store.</p>
+          <p class="sub">Free to download on iPhone. Subscription required.</p>
           <a class="appstore" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" aria-label="Download on the App Store" data-goatcounter-click="download-cta" data-goatcounter-title="App Store click: bottom CTA">
             <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
             <span><small>Download on the</small><strong>App Store</strong></span>

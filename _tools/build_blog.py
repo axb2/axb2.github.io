@@ -151,6 +151,12 @@ def build_post(p, by_slug):
     minutes = max(1, round(p["words"] / 220))
 
     body = p["body"].replace("<!-- app-cta -->", app_cta())
+    # Keep the short answer ahead of the contents list.
+    lead, separator, rest = body.partition("<h2 ")
+    if separator:
+        body = separator + rest
+    else:
+        lead = ""
     toc_items = H2_RE.findall(body)
     toc = ""
     if len(toc_items) >= 3:
@@ -215,10 +221,10 @@ def build_post(p, by_slug):
         <div class="kicker">{esc(p['tag'])}</div>
         <h1>{esc(p['title'])}</h1>
         <p class="lede">{esc(p['description'])}</p>
-        <div class="meta"><time datetime="{p['date']}">{fmt_date(p['date'])}</time> &middot; {minutes} min read</div>
+        <div class="meta">By <a href="/">Mr. Johnson</a> &middot; <time datetime="{p['date']}">{fmt_date(p['date'])}</time> &middot; {minutes} min read</div>
       </header>
       <article class="prose">
-{toc}{body}
+{lead}{toc}{body}
         <p class="note">This article is for general information and isn't medical advice. If porn use is tied to depression, anxiety, trauma or thoughts of self-harm, please talk to a doctor or a licensed therapist.</p>
       </article>
     </div>
