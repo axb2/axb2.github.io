@@ -150,7 +150,7 @@ def build_post(p, by_slug):
     url = f"{SITE}/blog/{p['slug']}/"
     minutes = max(1, round(p["words"] / 220))
 
-    body = p["body"].replace("<!-- app-cta -->", app_cta())
+    body = p["body"].replace("<!-- app-cta -->", app_cta(**p.get("cta", {})))
     # Keep the short answer ahead of the contents list.
     lead, separator, rest = body.partition("<h2 ")
     if separator:
