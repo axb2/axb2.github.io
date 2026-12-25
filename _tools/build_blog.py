@@ -260,6 +260,10 @@ def build_index(posts):
       <h1>Quit porn for good.</h1>
       <p>Honest, practical guides on quitting porn, beating urges and building a streak that lasts.</p>
     </header>
+    <p style="text-align:center;margin:0 auto 32px;color:#78ebd5">
+      <a href="/tools/self-check/"><u>Private self-check</u></a> &nbsp; · &nbsp;
+      <a href="/tools/time-lost-calculator/"><u>Time lost calculator</u></a>
+    </p>
     <div class="post-grid">
 {chr(10).join(card(p, "h2") for p in posts)}
     </div>
@@ -273,6 +277,8 @@ def build_index(posts):
 def build_sitemap(posts):
     today = date.today().isoformat()
     urls = [(f"{SITE}/", today, "1.0"), (f"{SITE}/blog/", today, "0.8")]
+    for tool in ("self-check", "time-lost-calculator"):
+        urls.append((f"{SITE}/tools/{tool}/", "2026-12-25", "0.8"))
     urls += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"]), "0.7") for p in posts]
     rows = "\n".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>" for u, m, pr in urls
