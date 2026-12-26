@@ -95,6 +95,14 @@ function duration(minutes) {
   return [h && h.toLocaleString('en-US') + 'h', (m || !h) && m + 'm'].filter(Boolean).join(' ');
 }
 
+// A percentage of whole minutes can include quarter minutes.
+function weeklyDuration(minutes) {
+  const whole = Math.floor(minutes);
+  const seconds = (minutes - whole) * 60;
+  if (!seconds) return duration(whole);
+  return (whole ? duration(whole) + ' ' : '') + seconds + 's';
+}
+
 function calculator() {
   const fields = ['sessions', 'minutes', 'years'].map($);
   function update() {
@@ -115,15 +123,23 @@ function calculator() {
       return;
     }
     const yearly = weekly * 52;
-    const saved = yearly * Number($('goal').value);
+    const weeklySaved = weekly * Number($('goal').value);
+    const saved = weeklySaved * 52;
     set('week', duration(weekly));
     set('year', duration(yearly));
     $('pastRow').hidden = !Number.isFinite(years);
     set('past', Number.isFinite(years) ? duration(yearly * years) : '');
     set('saved', duration(saved));
-    const walks = Math.floor(saved / 30);
-    set('comparison', walks ? 'Enough time for ' + walks.toLocaleString('en-US') + ' half-hour walk' + (walks === 1 ? '.' : 's.') :
-      saved ? 'Even a few minutes can give you a moment to yourself.' : 'At this pace, you’re already at zero.');
+    if (!weekly) {
+      set('comparison', 'At this pace, you’re already at zero.');
+    } else {
+      const remaining = weekly - weeklySaved;
+      const change = remaining
+        ? 'Going from ' + duration(weekly) + ' to ' + weeklyDuration(remaining)
+        : 'Quitting';
+      set('comparison', change + ' would free up ' + weeklyDuration(weeklySaved) +
+        ' each week. What would you like to do with that time?');
+    }
   }
   function reset() {
     fields.forEach(input => { input.value = ''; });
