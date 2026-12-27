@@ -1,0 +1,14 @@
+#timer {scroll-margin-top:90px}
+#timer select {margin:8px 0 18px;font-size:17px}
+#begin {width:100%}
+#clock {font-size:clamp(52px,7vw,80px);font-weight:750;line-height:1.2;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#elapsed {margin:14px 0 22px}
+#detail {margin:10px 0 20px;min-height:6.2em}
+#toggle {flex:1}
+#reset {padding:0 12px}
+#toggle[hidden]+#reset {width:100%}
+#session .actions {gap:14px}
+#timer :is(button,select) {scroll-margin-top:100px}
+#timer button:focus-visible {outline-offset:3px}
+.guide li {margin:12px 0;color:#ced2f4}
+@media(max-width:520px){#detail {min-height:0}.intro img {width:86px}}
