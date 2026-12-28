@@ -775,7 +775,12 @@
       gap: 16px;
     }
 
-    @media (min-width: 901px) { .blog-cards.tools { grid-template-columns: repeat(2, 1fr); } }
+    #tools { scroll-margin-top: 72px; }
+    .tools .blog-card { scroll-margin-top: 88px; }
+    .tools .blog-card:focus-visible, .tools-link:focus-visible {
+      outline: 3px solid var(--orange-2);
+      outline-offset: 3px;
+    }
 
     .blog-card {
       display: block;
@@ -1097,8 +1102,22 @@
       .skin img { height: 220px; }
     }
 
+    @media (max-width: 800px) {
+      .nav-links a:not(.btn) { padding: 11px 8px; }
+      .nav-links .btn { margin-left: 0; padding-inline: 14px; }
+    }
+
+    @media (min-width: 641px) and (max-width: 720px) {
+      .nav-inner { padding-inline: 16px; }
+      .nav-links a:not(.btn) { padding-inline: 5px; }
+    }
+
     @media (max-width: 640px) {
-      .nav-links a:not(.btn) { display: none; }
+      .nav-links a:not(.btn):not(.tools-link) { display: none; }
+      .nav-inner { padding-inline: 16px; }
+      .tools { margin-top: 24px; gap: 12px; }
+      .tools .blog-card { padding: 18px 20px; border-radius: 18px; }
+      .tools .blog-card h3 { margin: 4px 0; font-size: 18px; }
 
       .nav-inner { height: 64px; }
 
@@ -1130,6 +1149,11 @@
 
       .cta-john { height: 260px; }
     }
+    @media (max-width: 360px) {
+      .nav-inner { padding-inline: 10px; }
+      .nav .brand { gap: 6px; font-size: 15px; }
+      .nav-links .btn { padding-inline: 10px; }
+    }
   </style>
 </head>
 <body>
@@ -1143,6 +1167,7 @@
       <nav class="nav-links">
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
+        <a class="tools-link" href="#tools">Tools</a>
         <a href="/blog/">Blog</a>
         <a href="#privacy">Privacy</a>
         <a class="btn btn-small" href="https://apps.apple.com/app/mr-johnson-quit-porn/id6753561976" data-goatcounter-click="download-header" data-goatcounter-title="App Store click: header">Download</a>
@@ -1378,28 +1403,34 @@
       </div>
     </section>
 
-    <!-- BLOG -->
-    <section class="section" id="tools" style="padding-top:40px;">
+    <!-- FREE TOOLS -->
+    <section class="section" id="tools" aria-labelledby="tools-heading" style="padding-top:40px;">
       <div class="wrap">
         <div class="center">
-          <div class="kicker reveal">Free tools</div>
-          <h2 class="h2 reveal">Where do you want to start?</h2>
+          <div class="kicker">Free tools</div>
+          <h2 class="h2" id="tools-heading">Where do you want to start?</h2>
         </div>
         <div class="blog-cards tools">
-          <a class="blog-card reveal" href="/tools/self-check/">
+          <a class="blog-card" href="/tools/urge-surfing-timer/">
+            <span>Urge surfing timer &rarr;</span>
+            <h3>Feeling an urge right now?</h3>
+            <p>Follow three quiet prompts for 1, 3 or 5 minutes.</p>
+          </a>
+          <a class="blog-card" href="/tools/self-check/">
             <span>Private self-check &rarr;</span>
             <h3>Is porn getting in the way?</h3>
             <p>Answer three questions and find a next step that fits your goals.</p>
           </a>
-          <a class="blog-card reveal" href="/tools/time-lost-calculator/">
+          <a class="blog-card" href="/tools/time-lost-calculator/">
             <span>Time lost calculator &rarr;</span>
             <h3>How much time could you get back?</h3>
-            <p>Compare cutting back with quitting and see what changes over a year.</p>
+            <p>Compare cutting back with quitting and see your weekly and yearly estimates.</p>
           </a>
         </div>
       </div>
     </section>
 
+    <!-- BLOG -->
     <section class="section" style="padding-top: 40px;">
       <div class="wrap">
         <div class="center">
