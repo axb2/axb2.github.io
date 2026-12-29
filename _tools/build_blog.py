@@ -280,9 +280,8 @@ def build_sitemap(posts):
     blog_modified = max(p.get("updated", p["date"]) for p in posts)
     # The homepage is maintained separately. Change its lastmod only when editing index.html.
     urls = [(f"{SITE}/", "2026-12-28", "1.0"), (f"{SITE}/blog/", blog_modified, "0.8")]
-    for tool in ("self-check", "time-lost-calculator"):
-        urls.append((f"{SITE}/tools/{tool}/", "2026-12-25", "0.8"))
-    urls.append((f"{SITE}/tools/urge-surfing-timer/", "2026-12-27", "0.8"))
+    for tool in ("self-check", "time-lost-calculator", "urge-surfing-timer"):
+        urls.append((f"{SITE}/tools/{tool}/", "2026-12-29", "0.8"))
     urls += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"]), "0.7") for p in posts]
     rows = "\n".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>" for u, m, pr in urls
