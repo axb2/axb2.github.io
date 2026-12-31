@@ -22,6 +22,7 @@ Run from the repo root:  python3 _tools/build_blog.py
 import html
 import json
 import re
+import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
 
@@ -272,16 +273,27 @@ def build_index(posts):
 """
     page += FOOTER
     OUT.mkdir(exist_ok=True)
-    (OUT / "index.html").write_text(page, encoding="utf-8")
+    out = OUT / "index.html"
+    changed = not out.exists() or out.read_text(encoding="utf-8") != page
+    out.write_text(page, encoding="utf-8")
+    return changed
 
 
-def build_sitemap(posts):
-    # A rebuild alone does not change the blog index.
+def build_sitemap(posts, index_changed):
+    # Preserve the lastmod of an unchanged listing; an article-only edit is not an index edit.
     blog_modified = max(p.get("updated", p["date"]) for p in posts)
+    previous_sitemap = ROOT / "sitemap.xml"
+    if not index_changed and previous_sitemap.exists():
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        for entry in ET.parse(previous_sitemap).findall("s:url", ns):
+            if entry.findtext("s:loc", namespaces=ns) == f"{SITE}/blog/":
+                blog_modified = entry.findtext("s:lastmod", default=blog_modified, namespaces=ns)
+                break
     # The homepage is maintained separately. Change its lastmod only when editing index.html.
     urls = [(f"{SITE}/", "2026-12-28", "1.0"), (f"{SITE}/blog/", blog_modified, "0.8")]
-    for tool in ("self-check", "time-lost-calculator", "urge-surfing-timer"):
-        urls.append((f"{SITE}/tools/{tool}/", "2026-12-29", "0.8"))
+    tool_modified = {"self-check": "2026-12-30", "time-lost-calculator": "2026-12-30", "urge-surfing-timer": "2026-12-29"}
+    for tool, modified in tool_modified.items():
+        urls.append((f"{SITE}/tools/{tool}/", modified, "0.8"))
     urls += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"]), "0.7") for p in posts]
     rows = "\n".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>" for u, m, pr in urls
@@ -297,8 +309,8 @@ def main():
     by_slug = {p["slug"]: p for p in posts}
     for p in posts:
         build_post(p, by_slug)
-    build_index(posts)
-    build_sitemap(posts)
+    index_changed = build_index(posts)
+    build_sitemap(posts, index_changed)
     print(f"Built {len(posts)} posts, blog index and sitemap.xml")
 
 
